@@ -4,7 +4,7 @@ Bryson Pizer
 
 2/22/2023
 
-#Overview
+# Overview
 Project Apples is a turn-based RPG puzzle game where the player must recruit party members in order to defeat enemies.  The catch?  Only a specific combination of party members has the resources to succeed in each battle!  Do you have the brains and the brawn to defeat the forces of evil?
 
 The scene will be set in a top-down/isometric 2D fantasy world.  Potential party members will be out and about, each with their own wants and/or needs which you must satisfy to get them onto your side.  A threat will be looming at a choke point in the map, blocking your progress and access to more potential party members.  After completing the requests of the correct characters and recruiting them to your side, you can defeat the threat and progress to the next area in the game.  Rinse and repeat until you have defeated the _Master of all Evil_ (the final boss).  As you progress, you will require specific characters to unlock other characters, and you may even need to backtrack to unlock characters in previous areas.  Certain characters may not have their time to shine until much later in the game, against a threat that they specifically counter.  Experimentation is key, and there may even be secrets for those players who defeat foes in ways the developer didn't intend (shhhhh).
