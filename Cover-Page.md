@@ -15,3 +15,15 @@ The game will be played on PC (it will be required to run unity game files), int
 # Premise
 You are a young hero living in a fantasy land who wishes to defeat the Master of all Evil.  However, you know that you can't complete such a momentous task on your own.  You will need _ALL_ the help you can get.  You must recruit every battle-ready being you can convince to join your cause, in case their unique skill sets are exactly what you need to progress on your righteous quest.
 
+
+# Features
+- **Core puzzles in the form of turn-based RPG-style battles**
+- Enjoyable characters & story
+- Overworld puzzle solving
+- Character recruitment
+- Each Character will be in the intended solution for a battle at least once
+- Secret rewards for clearing battles with an unintended solution
+- Linear progression with some backtracking
+- Preview menus for characters, enemies, and interactable objects, detailing their overworld and in-battle characteristics.
+- Likely a 4-man party (maybe only 2 or 3 can be in battle at once, and you can swap them out at the cost of a turn)
+- Intricate turn-order system
