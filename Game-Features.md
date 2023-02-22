@@ -1,0 +1,10 @@
+- **Core puzzles in the form of turn-based RPG-style battles**
+- Enjoyable characters & story
+- Overworld puzzle solving
+- Character recruitment
+- Each Character will be in the intended solution for a battle at least once
+- Secret rewards for clearing battles with an unintended solution
+- Linear progression with some backtracking
+- Preview menus for characters, enemies, and interactable objects, detailing their overworld and in-battle characteristics.
+- Likely a 4-man party (maybe only 2 or 3 can be in battle at once, and you can swap them out at the cost of a turn)
+- Intricate turn-order system
